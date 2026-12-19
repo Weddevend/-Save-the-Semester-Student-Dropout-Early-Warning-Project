@@ -1,4 +1,4 @@
-,Age at enrollment,Tuition fees up to date,Curricular units 2nd sem (grade),Curricular units 2nd sem (approved),actual,prediction,p_Dropout,p_Enrolled,p_Graduate
+row,Age at enrollment,Tuition fees up to date,Curricular units 2nd sem (grade),Curricular units 2nd sem (approved),actual,prediction,p_Dropout,p_Enrolled,p_Graduate
 1041,20,1,13.142857142857142,6,Dropout,Graduate,0.060189959882754177,0.07495231829825799,0.8648577218189878
 2465,28,1,15.91111111111111,8,Dropout,Graduate,0.06137928079317405,0.07465629531028502,0.8639644238965409
 1935,19,1,13.142857142857142,6,Dropout,Graduate,0.05786054412150575,0.08073119128627464,0.8614082645922198

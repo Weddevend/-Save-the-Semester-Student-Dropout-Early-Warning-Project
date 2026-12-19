@@ -1,18 +1,30 @@
+# Save the Semester
 
-# INF 321 · Save the Semester
+INF 321 · Student Dropout Early Warning
 
-Open notebooks/final_project.ipynb from the project root or notebooks directory and run all in a fresh Python kernel. The original work is archived in notebooks/original_team.ipynb. Do not run the archive to prepare official data. No separate notebook execution is needed.
+[Final presentation (PDF)](presentation/Final.pdf) · [Executed notebook](notebooks/final_project.ipynb) · [Model comparison](results/cv.csv)
 
-Tested with Python 3.14, scikit-learn 1.9.1, pandas 3.0.5, numpy 2.5.3, scipy 1.18.1 and matplotlib 3.11.2. Install requirements.txt or use the smaller environment below.
+The university has 150 advising appointments in the first month. On 708 local validation records, the enrollment Random Forest ranked 102 of 227 observed dropouts in the first 150 places. Random selection would capture about 48 on average.
 
-    python3 -m pip install numpy pandas scipy matplotlib scikit-learn jupyter ipykernel nbconvert
-    jupyter nbconvert --to notebook --execute --inplace --ExecutePreprocessor.timeout=1200 notebooks/final_project.ipynb
-    python3 -m unittest -v test_project
+| Validation model | Inputs | Macro-F1 | Dropout recall |
+| --- | --- | ---: | ---: |
+| Random Forest | 18 enrollment fields | 0.533 | 55.5% |
+| SVM | 36 fields including both semesters | 0.719 | 75.3% |
 
-The notebook runs preprocessing, tuning and integration assertions. The unittest suite checks the saved team snapshot only. Results and new figures are regenerated. Review presentation/Final.pdf and docs/ before defense. Confirm personal contributions and IDs.
+Only the enrollment model ranks invitations. The full model requires second-semester results. These estimates measure prediction quality. The effect of advising on retention remains unknown.
 
-## Submission pending
+## Reproduce
 
-Local data/train.csv is provisional. data/test.csv contains Target and lacks id. Neither it nor data/data.csv enters the final pipeline. Data credit [Realinho et al., UCI 697](https://archive.ics.uci.edu/dataset/697/predict+students+dropout+and+academic+success), CC BY 4.0.
+Run from the repository root in a Python environment. The notebook includes preprocessing, six model families, shared ten-fold validation, clustering, hypothesis tests and output checks.
 
-Verify Moodle provenance and the description first. Place only the matching PROJECT_train.csv and PROJECT_test_features.csv pair under data/ alongside the existing files. Keep them private. Restart and rerun the notebook, review schema, duplicates, timing, profiles and model selection, and update all split-specific commentary, tests and slides. Run submit(verified=True) once in that kernel to refit the selected S pipeline on all official training rows and create predictions.csv at root. Existing submissions are protected against overwrite. The benchmark classifier uses all 36 features. D ranks early invitations independently. results/top150.csv contains local validation row numbers only.
+```sh
+python3 -m pip install -r requirements.txt
+jupyter nbconvert --to notebook --execute --inplace --ExecutePreprocessor.timeout=1200 notebooks/final_project.ipynb
+python3 -m unittest -v test_project
+```
+
+## Data
+
+[Realinho et al., UCI 697](https://archive.ics.uci.edu/dataset/697/predict+students+dropout+and+academic+success), CC BY 4.0. The team split uses 3,539 training rows. The notebook excludes the full source and the 885 labelled reserve rows. The row numbers in [top150.csv](results/top150.csv) refer only to local validation.
+
+Official predictions are pending. Verify the Moodle description and matching `*_train.csv` and `*_test_features.csv` before placing them in `data/`. Rerun the notebook, review the new results and refresh the written conclusions and presentation before calling `submit(verified=True)` once. The snapshot tests in `test_project.py` apply to the team split. Keep private data and regenerated student-level outputs out of Git.

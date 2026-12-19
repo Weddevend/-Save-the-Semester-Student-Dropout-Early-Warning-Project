@@ -1,4 +1,4 @@
-,Age at enrollment,Tuition fees up to date,Curricular units 2nd sem (grade),Curricular units 2nd sem (approved),Curricular units 2nd sem (enrolled),n,paid,dropout
+cluster,Age at enrollment,Tuition fees up to date,Curricular units 2nd sem (grade),Curricular units 2nd sem (approved),Curricular units 2nd sem (enrolled),n,paid,dropout
 0,37.0,1.0,12.142857142857142,5.0,6.0,291,0.8213058419243986,0.4329896907216495
 1,19.0,1.0,12.75,6.0,6.0,1859,0.9402904787520172,0.15868746637977407
 2,24.0,1.0,0.0,0.0,6.0,422,0.6587677725118484,0.943127962085308

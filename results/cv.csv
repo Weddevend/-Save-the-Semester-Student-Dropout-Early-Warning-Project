@@ -1,0 +1,13 @@
+mode,model,F1,sd,recall,params
+D,LR,0.5134869025736949,0.02925841749536032,0.5373626373626375,"{'model__C': 1, 'model__class_weight': 'balanced', 'model__max_iter': 800}"
+D,KNN,0.43328196676072384,0.022362400960340704,0.4714285714285714,"{'model__metric': 'manhattan', 'model__n_neighbors': 15, 'model__weights': 'uniform'}"
+D,SVM,0.51173395861437,0.02257718649119105,0.5351648351648353,"{'model__C': 0.1, 'model__class_weight': 'balanced', 'model__gamma': 'auto', 'model__kernel': 'linear'}"
+D,Tree,0.41823667554333427,0.02560717183505797,0.46483516483516485,"{'model__class_weight': None, 'model__criterion': 'gini', 'model__max_depth': 9, 'model__min_samples_leaf': 4, 'model__min_samples_split': 10}"
+D,Forest,0.5181683871819465,0.022828761757395916,0.5615384615384615,"{'model__class_weight': 'balanced', 'model__max_depth': 12, 'model__min_samples_leaf': 2, 'model__min_samples_split': 6, 'model__n_estimators': 80}"
+D,Boost,0.4935003957708418,0.01950931055705129,0.5659340659340659,"{'model__l2_regularization': 1, 'model__learning_rate': 0.06, 'model__max_iter': 90, 'model__max_leaf_nodes': 15}"
+S,LR,0.7164475918029285,0.03891758853181382,0.7417582417582418,"{'model__C': 1, 'model__class_weight': 'balanced', 'model__max_iter': 800}"
+S,KNN,0.6047475899466297,0.03729893592599805,0.6329670329670328,"{'model__metric': 'manhattan', 'model__n_neighbors': 15, 'model__weights': 'uniform'}"
+S,SVM,0.7175757381964638,0.038299449158934525,0.7153846153846154,"{'model__C': 2, 'model__class_weight': 'balanced', 'model__gamma': 0.02, 'model__kernel': 'rbf'}"
+S,Tree,0.6697266528229251,0.029756496085998237,0.7087912087912088,"{'model__class_weight': None, 'model__criterion': 'gini', 'model__max_depth': 9, 'model__min_samples_leaf': 4, 'model__min_samples_split': 10}"
+S,Forest,0.7107012632412484,0.03814741419931027,0.7142857142857143,"{'model__class_weight': 'balanced', 'model__max_depth': 12, 'model__min_samples_leaf': 2, 'model__min_samples_split': 6, 'model__n_estimators': 80}"
+S,Boost,0.7164981011128881,0.03423552497306507,0.7681318681318681,"{'model__l2_regularization': 1, 'model__learning_rate': 0.06, 'model__max_iter': 90, 'model__max_leaf_nodes': 15}"

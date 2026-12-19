@@ -3,3 +3,7 @@ __pycache__/
 .ipynb_checkpoints/
 .DS_Store
 .env
+data/*_train.csv
+data/*_test_features.csv
+data/*_data_description.md
+predictions.csv
